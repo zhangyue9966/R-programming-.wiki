@@ -15,11 +15,11 @@ Same as lapply, only simplified the results(vectors or matrix instead).
 
 ### apply
 Evaluate function ver the margin. (1:rows 2:columns)
-### shortcuts:
+shortcuts:
 rowSums=apply(x,1,sum)
 colMeans=apply(x,2,mean)
 
-## mapply
+### mapply
 multivariate application of functions
 It vectorizes a function that does not allow for vectorized arguments.
 
