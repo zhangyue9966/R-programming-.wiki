@@ -1,5 +1,7 @@
 Main topics in this week:
-Loop functions: lapply, apply, tapply, split, mapply
-Debugger, Parts 1-3
+1. Loop functions: lapply, apply, tapply, split, mapply
+2. Debugger, Parts 1-3
+
+
 
 
